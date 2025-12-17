@@ -1,0 +1,18 @@
+/**
+ * Converts a string to camelCase format.
+ * 
+ * Takes a string with words separated by spaces, hyphens, or underscores
+ * and converts it to camelCase where the first word is lowercase and
+ * each subsequent word is capitalized with no separators.
+ * 
+ * @param {string} str - The input string to convert
+ * @returns {string} The camelCase version of the input string
+ * 
+ * @example
+ * toCamelCase("hello world") // returns "helloWorld"
+ * toCamelCase("foo-bar-baz") // returns "fooBarbaz"
+ * toCamelCase("some_long_string") // returns "someLongString"
+ */
+function toCamelCase(str) {
+    // Implementation here
+}
